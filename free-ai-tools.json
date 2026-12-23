@@ -1,0 +1,863 @@
+{
+  "updated": "2026-12-23T23:02:56.540Z",
+  "source": "https://zerodollarai.pages.dev/tools/",
+  "license": "CC BY 4.0",
+  "tools": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "maker": "OpenAI",
+      "category": "Chat assistants",
+      "url": "https://chatgpt.com/",
+      "pricingPage": "https://chatgpt.com/pricing/",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "ChatGPT offers a free plan featuring unlimited text chats with GPT-6, along with chat history and access across web, iOS, and Android. Certain features like file uploads, image creation, and memory are limited on the free tier.",
+      "freeIncludes": [
+        "Unlimited text chats with GPT-6",
+        "Chat history",
+        "Access on web, iOS, Android"
+      ],
+      "limits": [
+        "Limited messages with uploads",
+        "Limited image creation",
+        "Limited voice chats",
+        "Limited deep research",
+        "Limited memory and context",
+        "Limited Codex access"
+      ],
+      "lastChecked": "2026-12-23T11:41:13.948Z",
+      "details": "https://zerodollarai.pages.dev/tools/chatgpt/"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "maker": "Anthropic",
+      "category": "Chat assistants",
+      "url": "https://claude.ai/",
+      "pricingPage": "https://claude.com/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$20"
+      },
+      "summary": "Claude provides a free plan that allows users to chat across web, desktop, and mobile platforms. The free tier includes Claude Design, Slides, Docs, Sheets, and Whiteboards, subject to usage limits every five hours and weekly. The lowest-priced individual plan is Pro at $20 billed monthly.",
+      "freeIncludes": [
+        "Chat on web, desktop, and mobile",
+        "Claude Design, Slides, Docs, Sheets, and Whiteboards"
+      ],
+      "limits": [
+        "Limited usage every 5 hours and every week"
+      ],
+      "lastChecked": "2026-12-23T11:41:14.338Z",
+      "details": "https://zerodollarai.pages.dev/tools/claude/"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "maker": "Google",
+      "category": "Chat assistants",
+      "url": "https://gemini.google.com/",
+      "pricingPage": "https://gemini.google/subscriptions/",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Google AI Plus",
+        "price": "$4.99 per month"
+      },
+      "summary": "Gemini provides a free plan at $0 per month with a Google Account, offering access to Gemini and 15 GB of cloud storage. Users can upgrade to paid tiers starting with Google AI Plus at $4.99 per month for additional features and increased access. The service also offers various business and professional plans with higher usage limits and integrated tools.",
+      "freeIncludes": [
+        "Access to Gemini",
+        "15 GB of cloud storage"
+      ],
+      "limits": [
+        "Compute-based usage limits factor in the complexity of your prompt, the features you use, and the length of your chat."
+      ],
+      "lastChecked": "2026-12-23T11:41:27.727Z",
+      "details": "https://zerodollarai.pages.dev/tools/gemini/"
+    },
+    {
+      "id": "copilot",
+      "name": "Microsoft Copilot",
+      "maker": "Microsoft",
+      "category": "Chat assistants",
+      "url": "https://copilot.microsoft.com/",
+      "pricingPage": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals",
+      "freePlan": false,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Microsoft 365 Personal",
+        "price": "$9.99"
+      },
+      "summary": "Microsoft Copilot does not offer an ongoing free plan, but includes references to free usage tiers compared against paid plans and a one-month trial. Paid plans start with Microsoft 365 Personal at $9.99 per month. Subscriptions automatically renew unless canceled.",
+      "freeIncludes": [],
+      "limits": [
+        "Subscription automatically renews unless canceled in Microsoft account.",
+        "AI features only available to subscription owner and cannot be shared; usage limits apply."
+      ],
+      "lastChecked": "2026-12-23T11:41:58.724Z",
+      "details": "https://zerodollarai.pages.dev/tools/copilot/"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "maker": "Perplexity AI",
+      "category": "Chat assistants",
+      "url": "https://www.perplexity.ai/",
+      "pricingPage": "https://www.perplexity.ai/pro",
+      "freePlan": null,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Popular",
+        "price": "$17"
+      },
+      "summary": "",
+      "freeIncludes": [
+        "The plan includes everything in Free when upgrading to Pro."
+      ],
+      "limits": [],
+      "lastChecked": "2026-12-23T11:42:52.376Z",
+      "details": "https://zerodollarai.pages.dev/tools/perplexity/"
+    },
+    {
+      "id": "le-chat",
+      "name": "Le Chat",
+      "maker": "Mistral AI",
+      "category": "Chat assistants",
+      "url": "https://chat.mistral.ai/",
+      "pricingPage": "https://mistral.ai/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$14.99"
+      },
+      "summary": "Mistral offers a Free plan that provides personal AI agent access with limited messages, web searches, and coding sessions. Users can also access basic image generation and editing on web and mobile.",
+      "freeIncludes": [
+        "Access on web and mobile.",
+        "Basic image generation and editing.",
+        "Access to Mistral Studio."
+      ],
+      "limits": [
+        "Limited messages and web searches.",
+        "Limited coding sessions."
+      ],
+      "lastChecked": "2026-12-23T11:43:25.451Z",
+      "details": "https://zerodollarai.pages.dev/tools/le-chat/"
+    },
+    {
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "maker": "Google",
+      "category": "Study and writing",
+      "url": "https://notebooklm.google.com/",
+      "pricingPage": "https://notebooklm.google/plans",
+      "freePlan": null,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "",
+      "freeIncludes": [
+        "Standard limits for chat and generating Slides, Audio Overviews, and other artifacts.",
+        "Access to Google's Gemini models.",
+        "Up to 600 sources per notebook."
+      ],
+      "limits": [],
+      "lastChecked": "2026-12-23T11:44:47.074Z",
+      "details": "https://zerodollarai.pages.dev/tools/notebooklm/"
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "maker": "Grammarly",
+      "category": "Study and writing",
+      "url": "https://www.grammarly.com/",
+      "pricingPage": "https://www.grammarly.com/plans",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$12 USD"
+      },
+      "summary": "Grammarly offers a free plan costing $0 USD per month for basic writing correction. A Pro plan is also available starting at $12 USD.",
+      "freeIncludes": [
+        "Write without spelling and grammar mistakes."
+      ],
+      "limits": [],
+      "lastChecked": "2026-12-23T11:44:47.488Z",
+      "details": "https://zerodollarai.pages.dev/tools/grammarly/"
+    },
+    {
+      "id": "notion-ai",
+      "name": "Notion AI",
+      "maker": "Notion",
+      "category": "Study and writing",
+      "url": "https://www.notion.com/product/ai",
+      "pricingPage": "https://www.notion.com/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Plus",
+        "price": "$10 per member / month"
+      },
+      "summary": "Notion offers a free plan for individuals and teams with a $0 monthly price. Solo users can add unlimited pages and blocks, while multi-member workspaces have block limits before upgrading. The lowest-paid individual plan starts at $10 per member per month.",
+      "freeIncludes": [
+        "Trial AI capabilities like generating docs, or autofilling databases",
+        "Databases including subtasks, dependencies, custom properties and more",
+        "Add as many pages and blocks as you like if using by yourself",
+        "Basic page analytics including viewers and views over time"
+      ],
+      "limits": [
+        "Limited number of blocks for multi-member Free Plan workspaces before upgrading",
+        "Cannot add new content blocks when reaching the limit, though existing blocks remain readable and editable",
+        "File uploads are limited to 5 MB each on the Free plan"
+      ],
+      "lastChecked": "2026-12-23T11:44:47.745Z",
+      "details": "https://zerodollarai.pages.dev/tools/notion-ai/"
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "maker": "Runway",
+      "category": "Video",
+      "url": "https://runwayml.com/",
+      "pricingPage": "https://runwayml.com/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "Runway offers a free forever plan that provides 125 one-time credits to explore their AI tools. Users can also upgrade to paid plans starting at $12 per month for ongoing monthly credits and more features.",
+      "freeIncludes": [
+        "125 one-time credits to explore Runway's AI tools",
+        "A selection of generative creative models to test concepts"
+      ],
+      "limits": [
+        "Includes 125 credits (one time)"
+      ],
+      "lastChecked": "2026-12-23T11:46:40.056Z",
+      "details": "https://zerodollarai.pages.dev/tools/runway/"
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "maker": "HeyGen",
+      "category": "Video",
+      "url": "https://www.heygen.com/",
+      "pricingPage": "https://www.heygen.com/pricing",
+      "freePlan": true,
+      "cardRequired": "no",
+      "paidFrom": {
+        "name": "Creator",
+        "price": "$29 / mo"
+      },
+      "summary": "HeyGen offers a Free plan providing 3 videos a month with watermarks and access to basic presenters and languages. No payment card is required to start. The lowest-priced paid plan is the Creator plan at $29 / mo.",
+      "freeIncludes": [
+        "3 videos a month, watermarked",
+        "Videos up to 1 minute each",
+        "Access to Avatar 6 and Video Agent",
+        "One Custom Video Avatar, plus 500+ ready-made presenters",
+        "30+ languages"
+      ],
+      "limits": [
+        "3 videos a month, watermarked",
+        "Videos up to 1 minute each"
+      ],
+      "lastChecked": "2026-12-23T11:46:40.392Z",
+      "details": "https://zerodollarai.pages.dev/tools/heygen/"
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "maker": "Pika",
+      "category": "Video",
+      "url": "https://pika.art/",
+      "pricingPage": "https://pika.art/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "Pika offers a Free plan with access to all models and no watermarks on exports, though it relies on credit packs since it includes zero monthly credits. A credit card is not explicitly mentioned as required for the free tier, and paid plans start at $10 per month.",
+      "freeIncludes": [
+        "All models",
+        "2 video and 2 image plus audio in parallel",
+        "No watermark"
+      ],
+      "limits": [
+        "0 monthly credits, requires credit packs",
+        "Not included: Commercial license",
+        "Not included: Priority queue",
+        "Not included: Early access to new models"
+      ],
+      "lastChecked": "2026-12-23T11:46:46.947Z",
+      "details": "https://zerodollarai.pages.dev/tools/pika/"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "maker": "ElevenLabs",
+      "category": "Audio and voice",
+      "url": "https://elevenlabs.io/",
+      "pricingPage": "https://elevenlabs.io/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Starter",
+        "price": "$6 /mo"
+      },
+      "summary": "ElevenLabs offers a Free plan costing $0 per month that includes 10k credits per month and 3 Projects in Studio. The cheapest paid plan is the Starter plan for $6 per month.",
+      "freeIncludes": [
+        "Text to Speech",
+        "3 Projects in Studio",
+        "10k credits per month"
+      ],
+      "limits": [
+        "Rollover does not apply to the Free plan"
+      ],
+      "lastChecked": "2026-12-23T11:46:53.416Z",
+      "details": "https://zerodollarai.pages.dev/tools/elevenlabs/"
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "maker": "Suno",
+      "category": "Audio and voice",
+      "url": "https://suno.com/",
+      "pricingPage": "https://suno.com/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$8 / month"
+      },
+      "summary": "Suno offers a Free forever plan that provides daily song credits, access to free models, and standard features at no cost. The lowest-priced paid plan is Pro, which is available for $8 / month when billed annually.",
+      "freeIncludes": [
+        "Access to our free models",
+        "50 song credits per day",
+        "Standard features only",
+        "Upload up to 8 min of audio",
+        "Shared creation queue"
+      ],
+      "limits": [
+        "No monthly song downloads",
+        "No commercial rights",
+        "No add-on song credit purchases",
+        "No stem separation"
+      ],
+      "lastChecked": "2026-12-23T11:46:53.620Z",
+      "details": "https://zerodollarai.pages.dev/tools/suno/"
+    },
+    {
+      "id": "otter",
+      "name": "Otter.ai",
+      "maker": "Otter.ai",
+      "category": "Audio and voice",
+      "url": "https://otter.ai/",
+      "pricingPage": "https://otter.ai/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "",
+      "freeIncludes": [
+        "iOS and Android apps",
+        "300 monthly transcription minutes",
+        "Otter MCP server"
+      ],
+      "limits": [
+        "30 minutes max transcription time per conversation",
+        "3 lifetime per user max number of pre-recorded audio/video files for import",
+        "25 most recent conversation history",
+        "20 max monthly queries for Otter AI Chat"
+      ],
+      "lastChecked": "2026-12-23T11:46:53.981Z",
+      "details": "https://zerodollarai.pages.dev/tools/otter/"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "maker": "GitHub",
+      "category": "Coding",
+      "url": "https://github.com/features/copilot",
+      "pricingPage": "https://github.com/features/copilot/plans",
+      "freePlan": true,
+      "cardRequired": "no",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$ 10 USD per user / month"
+      },
+      "summary": "GitHub Copilot offers a free plan with basic features and 2,000 completions per month. No payment card is required to sign up for the free tier. Paid plans start at $10 USD per user per month for additional capabilities and models.",
+      "freeIncludes": [
+        "2,000 completions per month",
+        "Access to Haiku 4.5, GPT-5 mini, and more",
+        "Copilot CLI",
+        "Community Support"
+      ],
+      "limits": [
+        "Limited chat and agent usage"
+      ],
+      "lastChecked": "2026-12-23T11:46:54.589Z",
+      "details": "https://zerodollarai.pages.dev/tools/github-copilot/"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "maker": "Anysphere",
+      "category": "Coding",
+      "url": "https://cursor.com/",
+      "pricingPage": "https://cursor.com/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Plus",
+        "price": "$8 /month"
+      },
+      "summary": "Cursor offers a Free plan at $0 per month with limited AI usage. Users can upgrade to paid tiers starting from $8 per month for additional features and higher usage limits. Self-serve plans support major credit and debit cards.",
+      "freeIncludes": [
+        "Post, reply, and follow"
+      ],
+      "limits": [
+        "Limited AI usage",
+        "Limited agent requests",
+        "Limited Chat requests"
+      ],
+      "lastChecked": "2026-12-23T11:46:54.658Z",
+      "details": "https://zerodollarai.pages.dev/tools/cursor/"
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "maker": "Replit",
+      "category": "Coding",
+      "url": "https://replit.com/",
+      "pricingPage": "https://replit.com/pricing",
+      "freePlan": null,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Core",
+        "price": "$18 / month"
+      },
+      "summary": "",
+      "freeIncludes": [
+        "Up to 30 hours of chat on Free Mode",
+        "Up to 60 projects on Free Mode",
+        "$20 towards more powerful models",
+        "Unlimited workspaces",
+        "AI integrations"
+      ],
+      "limits": [],
+      "lastChecked": "2026-12-23T11:46:54.874Z",
+      "details": "https://zerodollarai.pages.dev/tools/replit/"
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "maker": "Lovable",
+      "category": "Coding",
+      "url": "https://lovable.dev/",
+      "pricingPage": "https://lovable.dev/pricing",
+      "freePlan": true,
+      "cardRequired": "no",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$25 / month"
+      },
+      "summary": "Lovable offers a free plan to start building web apps with daily build credits, monthly Cloud credits, and unlimited collaborators. No credit card is needed to start. The cheapest paid plan is Pro at $25 per month.",
+      "freeIncludes": [
+        "Free grants",
+        "Unlimited collaborators",
+        "5 lovable.app domains",
+        "Community support",
+        "Daily grant of 5 build credits (up to 30 a month)",
+        "Monthly grant of 20 Cloud credits"
+      ],
+      "limits": [
+        "Included grants of daily build credits expire at the end of each day and don't roll over"
+      ],
+      "lastChecked": "2026-12-23T11:46:55.203Z",
+      "details": "https://zerodollarai.pages.dev/tools/lovable/"
+    },
+    {
+      "id": "v0",
+      "name": "v0",
+      "maker": "Vercel",
+      "category": "Coding",
+      "url": "https://v0.app/",
+      "pricingPage": "https://v0.app/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Plus",
+        "price": "$90 /user/month"
+      },
+      "summary": "v0 offers a Free plan priced at $0 per month that includes free access to v0, app deployment to Vercel, and GitHub synchronization, subject to a 7 message per day limit. The lowest-priced paid tier is the Plus plan at $90 per user per month.",
+      "freeIncludes": [
+        "Free access to v0",
+        "Deploy apps to Vercel",
+        "Sync with GitHub"
+      ],
+      "limits": [
+        "7 message/day limit"
+      ],
+      "lastChecked": "2026-12-23T11:46:55.609Z",
+      "details": "https://zerodollarai.pages.dev/tools/v0/"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "maker": "StackBlitz",
+      "category": "Coding",
+      "url": "https://bolt.new/",
+      "pricingPage": "https://bolt.new/pricing",
+      "freePlan": true,
+      "cardRequired": "no",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$25 /month"
+      },
+      "summary": "Bolt offers a free forever plan that requires no payment card and includes collaborators, website hosting, and a monthly token allowance with daily limits. The cheapest paid plan is the Pro plan at $25 /month.",
+      "freeIncludes": [
+        "Up to 3 collaborators",
+        "300K tokens daily limit",
+        "1M tokens per month",
+        "Bolt branding on websites",
+        "Website hosting",
+        "Up to 333k web requests",
+        "Unlimited databases"
+      ],
+      "limits": [
+        "10MB file upload limit",
+        "Free plan tokens don’t roll over."
+      ],
+      "lastChecked": "2026-12-23T11:46:55.963Z",
+      "details": "https://zerodollarai.pages.dev/tools/bolt/"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "maker": "Windsurf",
+      "category": "Coding",
+      "url": "https://windsurf.com/",
+      "pricingPage": "https://windsurf.com/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$20 per month"
+      },
+      "summary": "The Free plan provides a light quota to code with agents, unlimited inline edits, and unlimited Tab completions. Paid plans start at $20 per month for the Pro tier.",
+      "freeIncludes": [
+        "Light quota to code with agents",
+        "Unlimited inline edits",
+        "Unlimited Tab completions"
+      ],
+      "limits": [
+        "Limited model availability"
+      ],
+      "lastChecked": "2026-12-23T11:47:00.139Z",
+      "details": "https://zerodollarai.pages.dev/tools/windsurf/"
+    },
+    {
+      "id": "gemini-api",
+      "name": "Gemini API",
+      "maker": "Google",
+      "category": "Developer APIs",
+      "url": "https://aistudio.google.com/",
+      "pricingPage": "https://ai.google.dev/gemini-api/docs/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "The Gemini API offers a free tier with access to Google AI Studio and free input and output tokens for certain models, with content used to improve products. Paid tiers provide higher rate limits, context caching, and access to more advanced models.",
+      "freeIncludes": [
+        "Free input & output tokens",
+        "Google AI Studio access"
+      ],
+      "limits": [
+        "Limited access to certain models",
+        "Content used to improve our products"
+      ],
+      "lastChecked": "2026-12-23T11:47:00.504Z",
+      "details": "https://zerodollarai.pages.dev/tools/gemini-api/"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "maker": "OpenRouter",
+      "category": "Developer APIs",
+      "url": "https://openrouter.ai/",
+      "pricingPage": "https://openrouter.ai/docs/api-reference/limits",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "OpenRouter provides free model variants subject to free usage limits. Users can check their rate limits and credits using the API.",
+      "freeIncludes": [
+        "Access to free model variants"
+      ],
+      "limits": [
+        "Free-model request caps apply based on free usage limits."
+      ],
+      "lastChecked": "2026-12-23T11:47:05.759Z",
+      "details": "https://zerodollarai.pages.dev/tools/openrouter/"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "maker": "Hugging Face",
+      "category": "Developer APIs",
+      "url": "https://huggingface.co/",
+      "pricingPage": "https://huggingface.co/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "PRO",
+        "price": "$9 /month"
+      },
+      "summary": "Hugging Face offers free options including basic CPU spaces and ZeroGPU access, while paid plans like PRO start at $9 per month.",
+      "freeIncludes": [
+        "CPU Basic hardware for spaces is available for free",
+        "ZeroGPU access is available for free"
+      ],
+      "limits": [],
+      "lastChecked": "2026-12-23T11:47:19.030Z",
+      "details": "https://zerodollarai.pages.dev/tools/hugging-face/"
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL",
+      "maker": "DeepL",
+      "category": "Study and writing",
+      "url": "https://www.deepl.com/",
+      "pricingPage": "https://www.deepl.com/en/pro",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "DeepL offers an ongoing free version for basic text translation alongside its paid plans. The lowest-priced paid plan is the Individual plan.",
+      "freeIncludes": [
+        "Text translation with 50,000 characters per user/month on the free version",
+        "Formal/informal tone setting on the free version",
+        "1 saved translation on the free version",
+        "File size limit of up to 5 MB on the free version",
+        "5 glossary entries per language pair on the free version"
+      ],
+      "limits": [],
+      "lastChecked": "2026-12-23T11:39:20.425Z",
+      "details": "https://zerodollarai.pages.dev/tools/deepl/"
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "maker": "Manus",
+      "category": "AI agents",
+      "url": "https://manus.im/",
+      "pricingPage": "https://manus.im/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": null,
+      "summary": "Manus offers a Free plan to try simple tasks with daily credit limits and basic task concurrency. The cheapest paid plan is Pro.",
+      "freeIncludes": [
+        "300 credits per day",
+        "3 tasks at once",
+        "2 automations"
+      ],
+      "limits": [
+        "Limited to 300 credits per day"
+      ],
+      "lastChecked": "2026-12-21T12:00:32.654Z",
+      "details": "https://zerodollarai.pages.dev/tools/manus/"
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro",
+      "maker": "Amazon Web Services",
+      "category": "Coding",
+      "url": "https://kiro.dev/",
+      "pricingPage": "https://kiro.dev/pricing/",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$20/month"
+      },
+      "summary": "Kiro provides a perpetual free tier that includes 50 credits per month. Free users have access to Claude Sonnet 4.5, Claude Haiku 4.5, and open-weight models. Paid plans start at $20/month for Kiro Pro.",
+      "freeIncludes": [
+        "50 credits per month",
+        "Access to Claude Sonnet 4.5, Claude Haiku 4.5, and open-weight models"
+      ],
+      "limits": [
+        "Access to models is subject to limits",
+        "Unused credits do not roll over to the following month",
+        "The free tier is not included in GovCloud pricing"
+      ],
+      "lastChecked": "2026-12-23T11:39:24.604Z",
+      "details": "https://zerodollarai.pages.dev/tools/kiro/"
+    },
+    {
+      "id": "jetbrains-ai",
+      "name": "JetBrains AI",
+      "maker": "JetBrains",
+      "category": "Coding",
+      "url": "https://www.jetbrains.com/ai/",
+      "pricingPage": "https://www.jetbrains.com/ai-ides/buy/",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "AI Pro",
+        "price": "$100.00"
+      },
+      "summary": "JetBrains AI offers a free plan called AI Free that provides unlimited AI completion and three monthly AI credits. Individual users can also start with a free 30-day AI Pro trial.",
+      "freeIncludes": [
+        "Unlimited AI completion in JetBrains IDEs",
+        "3 monthly AI credits"
+      ],
+      "limits": [
+        "Only available for commercial IDE versions"
+      ],
+      "lastChecked": "2026-12-23T11:39:24.749Z",
+      "details": "https://zerodollarai.pages.dev/tools/jetbrains-ai/"
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "maker": "Descript",
+      "category": "Video",
+      "url": "https://www.descript.com/",
+      "pricingPage": "https://www.descript.com/pricing",
+      "freePlan": true,
+      "cardRequired": "no",
+      "paidFrom": {
+        "name": "Hobbyist",
+        "price": "$ 16"
+      },
+      "summary": "Descript offers a free plan that lets you explore text-based editing and AI features without needing a credit card. Paid plans start with the Hobbyist tier for those who need higher limits and watermark-free exports.",
+      "freeIncludes": [
+        "Text-based editing and AI tools access"
+      ],
+      "limits": [],
+      "lastChecked": "2026-12-23T11:39:29.937Z",
+      "details": "https://zerodollarai.pages.dev/tools/descript/"
+    },
+    {
+      "id": "synthesia",
+      "name": "Synthesia",
+      "maker": "Synthesia",
+      "category": "Video",
+      "url": "https://www.synthesia.io/",
+      "pricingPage": "https://www.synthesia.io/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Starter",
+        "price": "$19"
+      },
+      "summary": "Synthesia offers a free Basic plan that includes limited monthly allowances for studio video creation, dubbing, and survey responses. The lowest-priced paid plan starts at $19 per month. Users can also upgrade to paid subscription tiers for higher credit allowances and advanced features.",
+      "freeIncludes": [
+        "1 Syren video - limited promo",
+        "10 minutes of Studio video creation or dubbing",
+        "3 survey responses",
+        "500 credits to spend on anything"
+      ],
+      "limits": [
+        "Videos you create with Syren on the Basic plan are capped at 3 minutes.",
+        "Videos carry a Synthesia watermark",
+        "Unused credits do not roll over into the next month."
+      ],
+      "lastChecked": "2026-12-23T11:40:56.251Z",
+      "details": "https://zerodollarai.pages.dev/tools/synthesia/"
+    },
+    {
+      "id": "krea",
+      "name": "Krea",
+      "maker": "Krea",
+      "category": "Images",
+      "url": "https://www.krea.ai/",
+      "pricingPage": "https://www.krea.ai/pricing",
+      "freePlan": true,
+      "cardRequired": "no",
+      "paidFrom": {
+        "name": "Basic",
+        "price": "$5 /month"
+      },
+      "summary": "Krea provides a Free plan offering 100 units per day at no cost. No credit card is required to begin.",
+      "freeIncludes": [
+        "100 units / day",
+        "$0 /month",
+        "No credit card required"
+      ],
+      "limits": [
+        "Limited to 100 units per day on the Free plan"
+      ],
+      "lastChecked": "2026-12-23T11:40:56.546Z",
+      "details": "https://zerodollarai.pages.dev/tools/krea/"
+    },
+    {
+      "id": "udio",
+      "name": "Udio",
+      "maker": "Udio",
+      "category": "Audio and voice",
+      "url": "https://www.udio.com/",
+      "pricingPage": "https://www.udio.com/pricing",
+      "freePlan": true,
+      "cardRequired": "no",
+      "paidFrom": null,
+      "summary": "Udio offers a free plan with a daily and monthly credit quota to generate music with basic features. No credit card is required to sign up for the free plan. The lowest-priced paid tier is the Standard plan.",
+      "freeIncludes": [
+        "10 credits per day and 100 credits per month (no rollovers)",
+        "Generate up to 4 songs at the same time"
+      ],
+      "limits": [
+        "Limit of 3 full length (2:10s) song generations per day"
+      ],
+      "lastChecked": "2026-12-23T11:40:56.802Z",
+      "details": "https://zerodollarai.pages.dev/tools/udio/"
+    },
+    {
+      "id": "fathom",
+      "name": "Fathom",
+      "maker": "Fathom",
+      "category": "Audio and voice",
+      "url": "https://fathom.video/",
+      "pricingPage": "https://fathom.video/pricing",
+      "freePlan": true,
+      "cardRequired": "unknown",
+      "paidFrom": {
+        "name": "Premium",
+        "price": "$ 16"
+      },
+      "summary": "Fathom offers a free forever plan that includes unlimited recordings and transcriptions, instant AI call summaries, and a choice of bot-free or bot capture. Paid plans start at $16/month for individuals.",
+      "freeIncludes": [
+        "Unlimited recordings + transcriptions",
+        "Choice of bot-free or bot capture",
+        "Instant AI call summaries",
+        "Recordings & call storage (unlimited)",
+        "Transcription (unlimited)",
+        "Call downloads and clips (unlimited)"
+      ],
+      "limits": [
+        "Limited use AI action items"
+      ],
+      "lastChecked": "2026-12-23T11:41:13.465Z",
+      "details": "https://zerodollarai.pages.dev/tools/fathom/"
+    },
+    {
+      "id": "wafflenote",
+      "name": "Wafflenote",
+      "maker": "Wafflenote",
+      "category": "Study and writing",
+      "url": "https://wafflenote.com/",
+      "pricingPage": "https://wafflenote.com/pricing",
+      "freePlan": false,
+      "cardRequired": "no",
+      "paidFrom": {
+        "name": "Pro",
+        "price": "$12 a month"
+      },
+      "summary": "Wafflenote provides your first 3 meetings free with no payment card required, with no ongoing free plan available afterward. Recording new meetings requires upgrading to the Pro plan starting at $12 a month. Previously, Wafflenote offered an ongoing free plan.",
+      "freeIncludes": [
+        "Everything in Pro, for 3 meetings"
+      ],
+      "limits": [
+        "Your first 3 meetings are free",
+        "After them, recording needs Pro"
+      ],
+      "lastChecked": "2026-12-23T11:47:38.076Z",
+      "details": "https://zerodollarai.pages.dev/tools/wafflenote/"
+    }
+  ]
+}
