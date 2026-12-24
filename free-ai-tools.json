@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:03:34.699Z",
+  "updated": "2026-12-24T11:48:33.040Z",
   "source": "https://zerodollarai.pages.dev/tools/",
   "license": "CC BY 4.0",
   "tools": [
@@ -27,7 +27,7 @@
         "Limited memory and context",
         "Limited Codex access"
       ],
-      "lastChecked": "2026-12-23T11:41:13.948Z",
+      "lastChecked": "2026-12-24T11:46:31.601Z",
       "details": "https://zerodollarai.pages.dev/tools/chatgpt/"
     },
     {
@@ -51,7 +51,7 @@
       "limits": [
         "Limited usage every 5 hours and every week"
       ],
-      "lastChecked": "2026-12-23T11:41:14.338Z",
+      "lastChecked": "2026-12-24T11:46:31.904Z",
       "details": "https://zerodollarai.pages.dev/tools/claude/"
     },
     {
@@ -75,7 +75,7 @@
       "limits": [
         "Compute-based usage limits factor in the complexity of your prompt, the features you use, and the length of your chat."
       ],
-      "lastChecked": "2026-12-23T11:41:27.727Z",
+      "lastChecked": "2026-12-24T11:46:38.254Z",
       "details": "https://zerodollarai.pages.dev/tools/gemini/"
     },
     {
@@ -97,7 +97,7 @@
         "Subscription automatically renews unless canceled in Microsoft account.",
         "AI features only available to subscription owner and cannot be shared; usage limits apply."
       ],
-      "lastChecked": "2026-12-23T11:41:58.724Z",
+      "lastChecked": "2026-12-24T11:46:42.864Z",
       "details": "https://zerodollarai.pages.dev/tools/copilot/"
     },
     {
@@ -118,7 +118,7 @@
         "The plan includes everything in Free when upgrading to Pro."
       ],
       "limits": [],
-      "lastChecked": "2026-12-23T11:42:52.376Z",
+      "lastChecked": "2026-12-24T11:46:46.309Z",
       "details": "https://zerodollarai.pages.dev/tools/perplexity/"
     },
     {
@@ -144,7 +144,7 @@
         "Limited messages and web searches.",
         "Limited coding sessions."
       ],
-      "lastChecked": "2026-12-23T11:43:25.451Z",
+      "lastChecked": "2026-12-24T11:46:46.841Z",
       "details": "https://zerodollarai.pages.dev/tools/le-chat/"
     },
     {
@@ -164,7 +164,7 @@
         "Up to 600 sources per notebook."
       ],
       "limits": [],
-      "lastChecked": "2026-12-23T11:44:47.074Z",
+      "lastChecked": "2026-12-24T11:46:47.156Z",
       "details": "https://zerodollarai.pages.dev/tools/notebooklm/"
     },
     {
@@ -185,7 +185,7 @@
         "Write without spelling and grammar mistakes."
       ],
       "limits": [],
-      "lastChecked": "2026-12-23T11:44:47.488Z",
+      "lastChecked": "2026-12-24T11:46:47.502Z",
       "details": "https://zerodollarai.pages.dev/tools/grammarly/"
     },
     {
@@ -213,7 +213,7 @@
         "Cannot add new content blocks when reaching the limit, though existing blocks remain readable and editable",
         "File uploads are limited to 5 MB each on the Free plan"
       ],
-      "lastChecked": "2026-12-23T11:44:47.745Z",
+      "lastChecked": "2026-12-24T11:46:47.698Z",
       "details": "https://zerodollarai.pages.dev/tools/notion-ai/"
     },
     {
@@ -234,7 +234,7 @@
       "limits": [
         "Includes 125 credits (one time)"
       ],
-      "lastChecked": "2026-12-23T11:46:40.056Z",
+      "lastChecked": "2026-12-24T11:46:56.804Z",
       "details": "https://zerodollarai.pages.dev/tools/runway/"
     },
     {
@@ -262,7 +262,7 @@
         "3 videos a month, watermarked",
         "Videos up to 1 minute each"
       ],
-      "lastChecked": "2026-12-23T11:46:40.392Z",
+      "lastChecked": "2026-12-24T11:46:59.611Z",
       "details": "https://zerodollarai.pages.dev/tools/heygen/"
     },
     {
@@ -287,7 +287,7 @@
         "Not included: Priority queue",
         "Not included: Early access to new models"
       ],
-      "lastChecked": "2026-12-23T11:46:46.947Z",
+      "lastChecked": "2026-12-24T11:47:10.120Z",
       "details": "https://zerodollarai.pages.dev/tools/pika/"
     },
     {
@@ -312,7 +312,7 @@
       "limits": [
         "Rollover does not apply to the Free plan"
       ],
-      "lastChecked": "2026-12-23T11:46:53.416Z",
+      "lastChecked": "2026-12-24T11:47:12.652Z",
       "details": "https://zerodollarai.pages.dev/tools/elevenlabs/"
     },
     {
@@ -342,7 +342,7 @@
         "No add-on song credit purchases",
         "No stem separation"
       ],
-      "lastChecked": "2026-12-23T11:46:53.620Z",
+      "lastChecked": "2026-12-24T11:47:18.971Z",
       "details": "https://zerodollarai.pages.dev/tools/suno/"
     },
     {
@@ -367,7 +367,7 @@
         "25 most recent conversation history",
         "20 max monthly queries for Otter AI Chat"
       ],
-      "lastChecked": "2026-12-23T11:46:53.981Z",
+      "lastChecked": "2026-12-24T11:47:19.256Z",
       "details": "https://zerodollarai.pages.dev/tools/otter/"
     },
     {
@@ -393,7 +393,7 @@
       "limits": [
         "Limited chat and agent usage"
       ],
-      "lastChecked": "2026-12-23T11:46:54.589Z",
+      "lastChecked": "2026-12-24T11:47:19.871Z",
       "details": "https://zerodollarai.pages.dev/tools/github-copilot/"
     },
     {
@@ -418,7 +418,7 @@
         "Limited agent requests",
         "Limited Chat requests"
       ],
-      "lastChecked": "2026-12-23T11:46:54.658Z",
+      "lastChecked": "2026-12-24T11:47:19.918Z",
       "details": "https://zerodollarai.pages.dev/tools/cursor/"
     },
     {
@@ -443,7 +443,7 @@
         "AI integrations"
       ],
       "limits": [],
-      "lastChecked": "2026-12-23T11:46:54.874Z",
+      "lastChecked": "2026-12-24T11:47:20.108Z",
       "details": "https://zerodollarai.pages.dev/tools/replit/"
     },
     {
@@ -471,7 +471,7 @@
       "limits": [
         "Included grants of daily build credits expire at the end of each day and don't roll over"
       ],
-      "lastChecked": "2026-12-23T11:46:55.203Z",
+      "lastChecked": "2026-12-24T11:47:20.213Z",
       "details": "https://zerodollarai.pages.dev/tools/lovable/"
     },
     {
@@ -496,7 +496,7 @@
       "limits": [
         "7 message/day limit"
       ],
-      "lastChecked": "2026-12-23T11:46:55.609Z",
+      "lastChecked": "2026-12-24T11:47:20.580Z",
       "details": "https://zerodollarai.pages.dev/tools/v0/"
     },
     {
@@ -526,7 +526,7 @@
         "10MB file upload limit",
         "Free plan tokens don’t roll over."
       ],
-      "lastChecked": "2026-12-23T11:46:55.963Z",
+      "lastChecked": "2026-12-24T11:47:20.901Z",
       "details": "https://zerodollarai.pages.dev/tools/bolt/"
     },
     {
@@ -551,7 +551,7 @@
       "limits": [
         "Limited model availability"
       ],
-      "lastChecked": "2026-12-23T11:47:00.139Z",
+      "lastChecked": "2026-12-24T11:47:21.489Z",
       "details": "https://zerodollarai.pages.dev/tools/windsurf/"
     },
     {
@@ -593,7 +593,7 @@
       "limits": [
         "Free-model request caps apply based on free usage limits."
       ],
-      "lastChecked": "2026-12-23T11:47:05.759Z",
+      "lastChecked": "2026-12-24T11:47:31.622Z",
       "details": "https://zerodollarai.pages.dev/tools/openrouter/"
     },
     {
@@ -615,7 +615,7 @@
         "ZeroGPU access is available for free"
       ],
       "limits": [],
-      "lastChecked": "2026-12-23T11:47:19.030Z",
+      "lastChecked": "2026-12-24T11:47:32.045Z",
       "details": "https://zerodollarai.pages.dev/tools/hugging-face/"
     },
     {
@@ -637,7 +637,7 @@
         "5 glossary entries per language pair on the free version"
       ],
       "limits": [],
-      "lastChecked": "2026-12-23T11:39:20.425Z",
+      "lastChecked": "2026-12-24T11:43:34.273Z",
       "details": "https://zerodollarai.pages.dev/tools/deepl/"
     },
     {
@@ -685,7 +685,7 @@
         "Unused credits do not roll over to the following month",
         "The free tier is not included in GovCloud pricing"
       ],
-      "lastChecked": "2026-12-23T11:39:24.604Z",
+      "lastChecked": "2026-12-24T11:43:40.128Z",
       "details": "https://zerodollarai.pages.dev/tools/kiro/"
     },
     {
@@ -709,7 +709,7 @@
       "limits": [
         "Only available for commercial IDE versions"
       ],
-      "lastChecked": "2026-12-23T11:39:24.749Z",
+      "lastChecked": "2026-12-24T11:43:40.176Z",
       "details": "https://zerodollarai.pages.dev/tools/jetbrains-ai/"
     },
     {
@@ -730,7 +730,7 @@
         "Text-based editing and AI tools access"
       ],
       "limits": [],
-      "lastChecked": "2026-12-23T11:39:29.937Z",
+      "lastChecked": "2026-12-24T11:43:43.279Z",
       "details": "https://zerodollarai.pages.dev/tools/descript/"
     },
     {
@@ -758,7 +758,7 @@
         "Videos carry a Synthesia watermark",
         "Unused credits do not roll over into the next month."
       ],
-      "lastChecked": "2026-12-23T11:40:56.251Z",
+      "lastChecked": "2026-12-24T11:46:02.691Z",
       "details": "https://zerodollarai.pages.dev/tools/synthesia/"
     },
     {
@@ -783,7 +783,7 @@
       "limits": [
         "Limited to 100 units per day on the Free plan"
       ],
-      "lastChecked": "2026-12-23T11:40:56.546Z",
+      "lastChecked": "2026-12-24T11:46:28.613Z",
       "details": "https://zerodollarai.pages.dev/tools/krea/"
     },
     {
@@ -832,7 +832,7 @@
       "limits": [
         "Limited use AI action items"
       ],
-      "lastChecked": "2026-12-23T11:41:13.465Z",
+      "lastChecked": "2026-12-24T11:46:31.247Z",
       "details": "https://zerodollarai.pages.dev/tools/fathom/"
     },
     {
@@ -856,7 +856,7 @@
         "Your first 3 meetings are free",
         "After them, recording needs Pro"
       ],
-      "lastChecked": "2026-12-23T11:47:38.076Z",
+      "lastChecked": "2026-12-24T11:47:38.238Z",
       "details": "https://zerodollarai.pages.dev/tools/wafflenote/"
     }
   ]
