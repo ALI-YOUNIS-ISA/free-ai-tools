@@ -2,13 +2,13 @@
 
 What popular AI tools give you for **$0**, read from each tool's official pricing page and re-checked every day.
 
-**Updated:** 1 Jan 2027 · **Tools:** 35 · **Full details, limits and change history:** [zerodollarai.pages.dev](https://zerodollarai.pages.dev/tools/)
+**Updated:** 1 Jan 2027 · **Tools:** 36 · **Full details, limits and change history:** [zerodollarai.pages.dev](https://zerodollarai.pages.dev/tools/)
 
 Machine-readable copy: [`free-ai-tools.json`](free-ai-tools.json)
 
 ## Contents
 
-- [Chat assistants](#chat-assistants) (6)
+- [Chat assistants](#chat-assistants) (7)
 - [Study and writing](#study-and-writing) (5)
 - [Images](#images) (1)
 - [Video](#video) (5)
@@ -29,6 +29,7 @@ Machine-readable copy: [`free-ai-tools.json`](free-ai-tools.json)
 | [Le Chat](https://zerodollarai.pages.dev/tools/le-chat/) | Yes | Mistral offers a Free plan that provides personal AI agent access with limited messages, web searches, and coding sessions. Users can also access basic image… | — | $14.99 (Pro) | 1 Jan 2027 |
 | [Microsoft Copilot](https://zerodollarai.pages.dev/tools/copilot/) | Not verified | See the [official pricing page](https://www.microsoft.com/en-us/microsoft-copilot/for-individuals) | — | $9.99 (Microsoft 365 Personal) | 1 Jan 2027 |
 | [Perplexity](https://zerodollarai.pages.dev/tools/perplexity/) | Not verified | See the [official pricing page](https://www.perplexity.ai/pro) | — | $17 (Popular) | 1 Jan 2027 |
+| [Seb AI](https://sebaioffical.lovable.app) | Yes | Free AI chat by Seb AI Inc, no sign-up needed; free S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; tools and reasoning supported; API via Bearer/X-API-Key/JSON. | No | — | 1 Jan 2027 |
 
 ## Study and writing
 
